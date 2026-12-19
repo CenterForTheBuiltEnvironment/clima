@@ -18,4 +18,5 @@ The following sources will be divided according to:
 **AMY repositories:**
 
 * NASA [Power tool](https://power.larc.nasa.gov/data-access-viewer/);
-* Pacific Northwest National Laboratory [diyepw tool](https://github.com/IMMM-SFA/diyepw) (given set of WMOs station)
+* Pacific Northwest National Laboratory [diyepw tool](https://github.com/IMMM-SFA/diyepw) (given set of WMOs station);
+* [EPW.tools](https://epw.tools/amy-weather-files), actual years from 1990 for any coordinates as EPW (station observations where a station serves the site, reanalysis otherwise; a free account covers two files, further files are paid)
